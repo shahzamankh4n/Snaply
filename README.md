@@ -38,9 +38,9 @@ A modern, Instagram-inspired native iOS photo and video sharing application buil
 
 ## Screenshots
 
-| Login / Sign Up | Home Feed | Profile |
-| :---: | :---: | :---: |
-| *Coming soon* | *Working on it* | *Coming soon* |
+| Sign In | Sign Up |
+| :---: | :---: |
+| <img src="Screenshots/signin.png" width="250" alt="Sign In Screen" /> | <img src="Screenshots/signup.png" width="250" alt="Sign Up Screen" /> |
 
 ---
 
