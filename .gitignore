@@ -1,0 +1,12 @@
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+build/
+
+# macOS
+.DS_Store
+
+# Optional: uncomment if you want to keep Firebase keys private
+# GoogleService-Info.plist
