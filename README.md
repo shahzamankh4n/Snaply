@@ -40,7 +40,7 @@ A modern, Instagram-inspired native iOS photo and video sharing application buil
 
 | Login / Sign Up | Home Feed | Profile |
 | :---: | :---: | :---: |
-| *Coming soon* | *Coming soon* | *Coming soon* |
+| *Coming soon* | *Working on it* | *Coming soon* |
 
 ---
 
