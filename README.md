@@ -40,7 +40,7 @@ A modern, Instagram-inspired native iOS photo and video sharing application buil
 
 | Sign In | Sign Up |
 | :---: | :---: |
-| <img src="Screenshots/signIn.png" width="250" alt="Sign In Screen" /> | <img src="Screenshots/signUp.png" width="250" alt="Sign Up Screen" /> |
+| <img src="Screenshots/SignIn.png" width="250" alt="Sign In Screen" /> | <img src="Screenshots/SignUp.png" width="250" alt="Sign Up Screen" /> |
 
 ---
 
